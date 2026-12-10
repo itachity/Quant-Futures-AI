@@ -1,0 +1,21 @@
+{
+  "databento": {
+    "enabled": false,
+    "api_key": ""
+  },
+  "ibkr": {
+    "enabled": false,
+    "environment": "paper",
+    "host": "127.0.0.1",
+    "port": 7497,
+    "client_id": 1,
+    "account_id": ""
+  },
+  "local_llm": {
+    "enabled": false,
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "",
+    "api_key": ""
+  }
+}

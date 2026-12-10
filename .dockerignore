@@ -1,0 +1,43 @@
+.git/
+.github/
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Credentials
+.env
+.env.*
+config/api_keys*
+!config/api_keys.example.json
+config/secrets*
+config/*.local.json
+config/*.local.yaml
+config/*.local.yml
+secrets/
+credentials/
+
+# Local data
+data/
+catalog/
+models/
+checkpoints/
+logs/
+recordings/
+backtest_results/
+experiments/results/
+reports/generated/
+
+# Large files
+**/*.dbn
+**/*.dbn.zst
+**/*.parquet
+**/*.sqlite3
+**/*.duckdb
+**/*.pt
+**/*.pth
+**/*.ckpt
