@@ -71,12 +71,18 @@ def main() -> None:
             for ins in loader.load_instruments(raw_dir / e["path"], use_exchange_as_venue=False):
                 if isinstance(ins, FuturesContract):
                     latest[str(ins.raw_symbol)] = ins
-        wanted = {e["raw_symbol"] for e in entries}
+        # Only contracts with market data need a definition; a definition-only gap is just reported.
+        wanted = {e["raw_symbol"] for e in entries if e["schema"] in MARKET_SCHEMAS}
         missing = sorted(s for s in wanted if s not in latest)
         if missing:
-            raise SystemExit(f"[{name}] no definition for {missing}. Run the definitions job first.")
-        instruments = [latest[s] for s in sorted(wanted)]
-        if any(e["sha256"] not in built for e in entries if e["schema"] == "definition"):
+            raise SystemExit(f"[{name}] no definition for {missing}, which have market data. "
+                             "Re-run the definitions job for them before building.")
+        no_def = sorted({e["raw_symbol"] for e in entries if e["schema"] == "definition"} - set(latest))
+        if no_def:
+            print(f"[{name}] note: Databento returned no definition for {no_def} "
+                  "(fine while you have no market data for them)")
+        instruments = [latest[s] for s in sorted(set(latest) & ({e["raw_symbol"] for e in entries}))]
+        if instruments and any(e["sha256"] not in built for e in entries if e["schema"] == "definition"):
             catalog.write_instruments(instruments)
             for e in entries:
                 if e["schema"] == "definition" and e["sha256"] not in built:

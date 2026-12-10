@@ -7,6 +7,9 @@ Requires-Dist: nautilus_trader==2.0.0rc10
 Requires-Dist: databento==0.92.0
 Requires-Dist: polars==1.44.2
 Requires-Dist: pyyaml==6.0.4
+Requires-Dist: plotly==7.2.0
+Requires-Dist: tzdata==2026.6
+Requires-Dist: holidays==0.110
 Provides-Extra: dev
 Requires-Dist: pytest==9.2.0; extra == "dev"
 Requires-Dist: zstandard==0.26.0; extra == "dev"

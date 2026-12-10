@@ -29,6 +29,24 @@ def load_data_config() -> dict:
         return yaml.safe_load(f)
 
 
+def display_tz(cfg: dict | None = None):
+    """Time zone for showing times to you (config: display_timezone). Data stays in UTC."""
+    from zoneinfo import ZoneInfo
+    cfg = cfg or load_data_config()
+    return ZoneInfo(cfg.get("display_timezone", "America/Los_Angeles"))
+
+
+def fmt_local(t, cfg: dict | None = None) -> str:
+    """Format a UTC time (datetime, ISO string or Unix nanoseconds) in the display time zone."""
+    if isinstance(t, int):
+        t = dt.datetime.fromtimestamp(t / 1e9, dt.timezone.utc)
+    elif isinstance(t, str):
+        t = dt.datetime.fromisoformat(t)
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=dt.timezone.utc)
+    return t.astimezone(display_tz(cfg)).strftime("%Y-%m-%d %H:%M %Z")
+
+
 def path_from_config(cfg: dict, key: str) -> Path:
     p = repo_root() / cfg["storage"][key]
     if key.endswith("_file"):

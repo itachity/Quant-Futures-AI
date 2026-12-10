@@ -1,6 +1,10 @@
 # Phase 1 data settings. Paths are relative to the repository root.
 dataset: GLBX.MDP3
-cutoff: "2026-12-01"            # exclusive end for all downloads
+cutoff: "2026-12-01"            # exclusive end for all downloads (UTC dates)
+
+# How times are SHOWN in charts, reports and printouts. Stored data stays in UTC;
+# session and halt rules always use CME Chicago time. Any IANA name works.
+display_timezone: America/Los_Angeles
 
 storage:
   raw_path: data/raw
@@ -18,7 +22,7 @@ budget:
 markets:
   MES: {start: "2019-05-06", multiplier: 5,   tick: 0.25, proxy: ES,  max_gap_minutes: 30}
   MNQ: {start: "2019-05-06", multiplier: 2,   tick: 0.25, proxy: NQ,  max_gap_minutes: 30}
-  MBT: {start: "2021-05-03", multiplier: 0.1, tick: 5,    proxy: BTC, max_gap_minutes: 240}
+  MBT: {start: "2021-05-03", multiplier: 0.1, tick: 5, proxy: BTC, max_gap_minutes: 240, weekend_trading_from: "2026-05-29"}
 
 proxies:
   ES:  {start: "2010-06-06", end: "2019-05-06", multiplier: 50, tick: 0.25, max_gap_minutes: 30}
@@ -36,4 +40,4 @@ jobs:
   definitions:       {schema: definition, roots: [MES, MNQ, MBT, ES, NQ, BTC]}
   bars_micro:        {schema: ohlcv-1m,   roots: [MES, MNQ, MBT]}
   bars_proxy:        {schema: ohlcv-1m,   roots: [ES, NQ, BTC]}
-  tbbo_recent:       {schema: tbbo,       roots: [MES, MNQ, MBT], start: "2025-12-01", chunk_days: 31}
+  tbbo_recent:       {schema: tbbo,       roots: [MBT], start: "2025-12-01", chunk_days: 31}

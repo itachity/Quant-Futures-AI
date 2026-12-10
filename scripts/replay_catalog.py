@@ -6,7 +6,7 @@ them through the engine. Passes when every event arrives once, in time order.
 
 Usage:  python scripts/replay_catalog.py                         (MES, MNQ, MBT, last 5 days of data)
         python scripts/replay_catalog.py --catalog pilot --roots MES
-        python scripts/replay_catalog.py --roots MES --start 2026-03-02 --end 2026-03-07
+        python scripts/replay_catalog.py --roots MES --start 2026-03-02 --end 2026-03-07  (UTC dates)
 """
 from __future__ import annotations
 
@@ -21,7 +21,7 @@ from nautilus_trader.model import AccountType, BarType, Currency, Money, Nautilu
 from nautilus_trader.persistence import ParquetDataCatalog
 from nautilus_trader.trading import Strategy
 
-from quant_futures.settings import load_data_config, path_from_config, repo_root
+from quant_futures.settings import fmt_local, load_data_config, path_from_config, repo_root
 
 
 class CounterConfig(StrategyConfig):
@@ -66,7 +66,7 @@ def ns(d: dt.date) -> int:
 
 
 def fmt(t: int) -> str:
-    return dt.datetime.fromtimestamp(t / 1e9, dt.timezone.utc).strftime("%Y-%m-%d %H:%M")
+    return fmt_local(t)
 
 
 def main() -> None:
@@ -126,7 +126,7 @@ def main() -> None:
         expected = {"bars": len(bars), "quotes": len(quotes), "trades": len(trades)}
         ok = counter.n == expected and counter.backwards == 0 and len(bars) > 0
         all_ok &= ok
-        span = f"{fmt(start)} to {fmt(end)} UTC"
+        span = f"{fmt(start)} to {fmt(end)}"
         print(f"{'PASS' if ok else 'FAIL'}  {root} {iid} {span}: replayed {counter.n} "
               f"(catalog {expected}), out-of-order {counter.backwards}")
 

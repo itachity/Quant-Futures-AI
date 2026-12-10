@@ -9,6 +9,9 @@ dependencies = [
     "databento==0.92.0",
     "polars==1.44.2",
     "pyyaml==6.0.4",
+    "plotly==7.2.0",
+    "tzdata==2026.6",
+    "holidays==0.110",  # time zone database; Windows has none built in
 ]
 
 [project.optional-dependencies]

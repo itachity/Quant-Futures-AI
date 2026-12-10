@@ -18,7 +18,7 @@ import databento as db
 
 from quant_futures.manifest import Manifest, now_utc, sha256_file
 from quant_futures.plans import budget_lines
-from quant_futures.settings import load_api_key, load_data_config, path_from_config, to_date
+from quant_futures.settings import fmt_local, load_api_key, load_data_config, path_from_config, to_date
 
 
 def raw_file_path(raw_dir: Path, r: dict) -> Path:
@@ -71,7 +71,7 @@ def main() -> None:
     total = round(sum(r["est_cost_usd"] for r in todo), 4)
     age = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(plan["created_at"])
 
-    print(f"Plan '{args.job}' priced {plan['created_at']} ({age.days} days ago)")
+    print(f"Plan '{args.job}' priced {fmt_local(plan['created_at'], cfg)} ({age.days} days ago)")
     print(f"  {len(todo)} requests to buy, estimated ${total:.4f}; {len(plan['requests']) - len(todo)} already have")
     ok, lines = budget_lines(cfg, manifest.spent_usd(), total)
     print("\n".join("  " + s for s in lines))
