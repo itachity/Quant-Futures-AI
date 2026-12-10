@@ -1,0 +1,8 @@
+# Dates (exchange date, America/Chicago) on which a data gap is explained,
+# e.g. CME holidays and early closes. validate_catalog.py lists any gap that is
+# not a daily halt, a weekend or a date below. Check each against the CME
+# holiday calendar before adding it.
+#
+# "2025-12-25": Christmas, CME closed
+# "2025-11-28": Day after Thanksgiving, early close
+{}

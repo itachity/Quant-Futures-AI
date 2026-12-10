@@ -1,0 +1,39 @@
+# Phase 1 data settings. Paths are relative to the repository root.
+dataset: GLBX.MDP3
+cutoff: "2026-12-01"            # exclusive end for all downloads
+
+storage:
+  raw_path: data/raw
+  catalog_path: data/catalog            # MES, MNQ, MBT (real micro contracts)
+  proxy_catalog_path: data/catalog_proxy  # ES, NQ, BTC (research only, kept separate)
+  manifest_path: data/manifests
+  publishers_file: data/publishers_glbx.json
+
+budget:
+  credit_usd: 125.00
+  reserve_usd: 15.00               # never spend into this
+  max_plan_usd: 60.00              # refuse any single plan above this
+
+# Contract specs used to check instrument definitions (validate_catalog.py)
+markets:
+  MES: {start: "2019-05-06", multiplier: 5,   tick: 0.25, proxy: ES,  max_gap_minutes: 30}
+  MNQ: {start: "2019-05-06", multiplier: 2,   tick: 0.25, proxy: NQ,  max_gap_minutes: 30}
+  MBT: {start: "2021-05-03", multiplier: 0.1, tick: 5,    proxy: BTC, max_gap_minutes: 240}
+
+proxies:
+  ES:  {start: "2010-06-06", end: "2019-05-06", multiplier: 50, tick: 0.25, max_gap_minutes: 30}
+  NQ:  {start: "2010-06-06", end: "2019-05-06", multiplier: 20, tick: 0.25, max_gap_minutes: 30}
+  BTC: {start: "2017-12-17", end: "2021-05-03", multiplier: 5,  tick: 5,    max_gap_minutes: 240}
+
+# Days of data to add before each contract's front-month window, so the
+# next contract is already warm when the roll happens.
+roll_lead_days: 5
+
+# Download jobs. Run them in this order. Each job is: estimate -> approve -> download.
+jobs:
+  pilot_definitions: {schema: definition, roots: [MES], start: "2026-11-02", end: "2026-11-07"}
+  pilot_bars:        {schema: ohlcv-1m,   roots: [MES], start: "2026-11-02", end: "2026-11-07"}
+  definitions:       {schema: definition, roots: [MES, MNQ, MBT, ES, NQ, BTC]}
+  bars_micro:        {schema: ohlcv-1m,   roots: [MES, MNQ, MBT]}
+  bars_proxy:        {schema: ohlcv-1m,   roots: [ES, NQ, BTC]}
+  tbbo_recent:       {schema: tbbo,       roots: [MES, MNQ, MBT], start: "2025-12-01", chunk_days: 31}

@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/quant_futures/__init__.py
+src/quant_futures/manifest.py
+src/quant_futures/plans.py
+src/quant_futures/settings.py
+src/quant_futures_ai.egg-info/PKG-INFO
+src/quant_futures_ai.egg-info/SOURCES.txt
+src/quant_futures_ai.egg-info/dependency_links.txt
+src/quant_futures_ai.egg-info/requires.txt
+src/quant_futures_ai.egg-info/top_level.txt
+tests/test_gaps.py
+tests/test_pipeline_offline.py
