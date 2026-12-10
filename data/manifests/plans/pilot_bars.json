@@ -1,0 +1,24 @@
+{
+  "job": "pilot_bars",
+  "created_at": "2026-12-10T01:37:10+00:00",
+  "total_est_usd": 0.025,
+  "requests": [
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESZ6"
+      ],
+      "start": "2026-11-02",
+      "end": "2026-11-07",
+      "root": "MES",
+      "raw_symbol": "MESZ6",
+      "job": "pilot_bars",
+      "key": "a468acefbe3c4a5c7ffc",
+      "est_cost_usd": 0.024971,
+      "est_bytes": 383040,
+      "status": "to_buy"
+    }
+  ]
+}

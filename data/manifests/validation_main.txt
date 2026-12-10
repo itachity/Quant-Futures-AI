@@ -1,0 +1,165 @@
+PASS  284 downloads recorded for MBT, MES, MNQ
+PASS  MBT: contract specs (x0.1, tick 5)
+PASS  MBTK21.GLBX: 18682 bars, 18682 in front window 2021-05-03..2021-05-30
+PASS  MBTM21.GLBX: 20002 bars, 16937 in front window 2021-05-30..2021-06-27
+PASS  MBTN21.GLBX: 21610 bars, 18519 in front window 2021-06-27..2021-08-01
+PASS  MBTQ21.GLBX: 17446 bars, 14961 in front window 2021-08-01..2021-08-29
+PASS  MBTU21.GLBX: 17052 bars, 14756 in front window 2021-08-29..2021-09-26
+PASS  MBTV21.GLBX: 27277 bars, 24229 in front window 2021-09-26..2021-10-31
+PASS  MBTX21.GLBX: 21747 bars, 18977 in front window 2021-10-31..2021-11-28
+PASS  MBTZ21.GLBX: 23321 bars, 20803 in front window 2021-11-28..2022-01-02
+PASS  MBTF22.GLBX: 18804 bars, 16649 in front window 2022-01-02..2022-01-30
+PASS  MBTG22.GLBX: 19379 bars, 16965 in front window 2022-01-30..2022-02-27
+PASS  MBTH22.GLBX: 19607 bars, 16890 in front window 2022-02-27..2022-03-27
+PASS  MBTJ22.GLBX: 20561 bars, 18503 in front window 2022-03-27..2022-05-01
+PASS  MBTK22.GLBX: 18166 bars, 16148 in front window 2022-05-01..2022-05-29
+PASS  MBTM22.GLBX: 17184 bars, 15204 in front window 2022-05-29..2022-06-26
+PASS  MBTN22.GLBX: 18046 bars, 16162 in front window 2022-06-26..2022-07-31
+PASS  MBTQ22.GLBX: 13082 bars, 11397 in front window 2022-07-31..2022-08-28
+PASS  MBTU22.GLBX: 16229 bars, 14774 in front window 2022-08-28..2022-10-02
+PASS  MBTV22.GLBX: 12846 bars, 11083 in front window 2022-10-02..2022-10-30
+PASS  MBTX22.GLBX: 14629 bars, 12888 in front window 2022-10-30..2022-11-27
+PASS  MBTZ22.GLBX: 11341 bars, 10257 in front window 2022-11-27..2023-01-01
+PASS  MBTF23.GLBX: 10023 bars, 9188 in front window 2023-01-01..2023-01-29
+PASS  MBTG23.GLBX: 13177 bars, 11789 in front window 2023-01-29..2023-02-26
+PASS  MBTH23.GLBX: 18474 bars, 16980 in front window 2023-02-26..2023-04-02
+PASS  MBTJ23.GLBX: 15193 bars, 13437 in front window 2023-04-02..2023-04-30
+PASS  MBTK23.GLBX: 15260 bars, 13558 in front window 2023-04-30..2023-05-28
+PASS  MBTM23.GLBX: 17930 bars, 16543 in front window 2023-05-28..2023-07-02
+PASS  MBTN23.GLBX: 14428 bars, 12670 in front window 2023-07-02..2023-07-30
+PASS  MBTQ23.GLBX: 9967 bars, 8644 in front window 2023-07-30..2023-08-27
+PASS  MBTU23.GLBX: 12039 bars, 10874 in front window 2023-08-27..2023-10-01
+PASS  MBTV23.GLBX: 11782 bars, 10675 in front window 2023-10-01..2023-10-29
+PASS  MBTX23.GLBX: 14683 bars, 12822 in front window 2023-10-29..2023-11-26
+PASS  MBTZ23.GLBX: 20771 bars, 19146 in front window 2023-11-26..2023-12-31
+PASS  MBTF24.GLBX: 18735 bars, 16750 in front window 2023-12-31..2024-01-28
+PASS  MBTG24.GLBX: 18638 bars, 16874 in front window 2024-01-28..2024-02-25
+PASS  MBTH24.GLBX: 31684 bars, 29614 in front window 2024-02-25..2024-03-29
+PASS  MBTJ24.GLBX: 26093 bars, 22761 in front window 2024-03-29..2024-04-28
+PASS  MBTK24.GLBX: 30849 bars, 28240 in front window 2024-04-28..2024-06-02
+PASS  MBTM24.GLBX: 24419 bars, 21411 in front window 2024-06-02..2024-06-30
+PASS  MBTN24.GLBX: 24558 bars, 22069 in front window 2024-06-30..2024-07-28
+PASS  MBTQ24.GLBX: 31233 bars, 28358 in front window 2024-07-28..2024-09-01
+PASS  MBTU24.GLBX: 24838 bars, 22119 in front window 2024-09-01..2024-09-29
+PASS  MBTV24.GLBX: 26216 bars, 23486 in front window 2024-09-29..2024-10-27
+PASS  MBTX24.GLBX: 34534 bars, 31859 in front window 2024-10-27..2024-12-01
+PASS  MBTZ24.GLBX: 28252 bars, 24108 in front window 2024-12-01..2024-12-29
+PASS  MBTF25.GLBX: 33245 bars, 30268 in front window 2024-12-29..2025-02-02
+PASS  MBTG25.GLBX: 29408 bars, 25468 in front window 2025-02-02..2025-03-02
+PASS  MBTH25.GLBX: 30351 bars, 25956 in front window 2025-03-02..2025-03-30
+PASS  MBTJ25.GLBX: 27889 bars, 24345 in front window 2025-03-30..2025-04-27
+PASS  MBTK25.GLBX: 35636 bars, 31778 in front window 2025-04-27..2025-06-01
+PASS  MBTM25.GLBX: 28958 bars, 24793 in front window 2025-06-01..2025-06-29
+PASS  MBTN25.GLBX: 29091 bars, 25463 in front window 2025-06-29..2025-07-27
+PASS  MBTQ25.GLBX: 36602 bars, 32330 in front window 2025-07-27..2025-08-31
+PASS  MBTU25.GLBX: 29763 bars, 25475 in front window 2025-08-31..2025-09-28
+PASS  MBTV25.GLBX: 37209 bars, 32797 in front window 2025-09-28..2025-11-02
+PASS  MBTX25.GLBX: 30081 bars, 25675 in front window 2025-11-02..2025-11-30
+PASS  MBTZ25.GLBX: 28417 bars, 24439 in front window 2025-11-30..2025-12-28
+PASS  MBTZ25.GLBX: 671141 quotes (74670 same-instant repeats (11.1%, normal for TBBO); 16 crossed/locked quotes (0.002%; 15 at the 17:00 CT reopen auction), exclude these in fill models)
+PASS  MBTZ25.GLBX: 671141 trades (2912 same-instant repeats (0.4%, normal for TBBO))
+PASS  MBTF26.GLBX: 34109 bars, 31064 in front window 2025-12-28..2026-02-01
+PASS  MBTF26.GLBX: 707813 quotes (65219 same-instant repeats (9.2%, normal for TBBO); 24 crossed/locked quotes (0.003%; 22 at the 17:00 CT reopen auction), exclude these in fill models)
+PASS  MBTF26.GLBX: 707813 trades (2687 same-instant repeats (0.4%, normal for TBBO))
+PASS  MBTG26.GLBX: 30826 bars, 26324 in front window 2026-02-01..2026-03-01
+PASS  MBTG26.GLBX: 874638 quotes (95307 same-instant repeats (10.9%, normal for TBBO); 23 crossed/locked quotes (0.003%; 19 at the 17:00 CT reopen auction), exclude these in fill models)
+PASS  MBTG26.GLBX: 874638 trades (2604 same-instant repeats (0.3%, normal for TBBO))
+PASS  MBTH26.GLBX: 30557 bars, 25971 in front window 2026-03-01..2026-03-29
+PASS  MBTH26.GLBX: 687808 quotes (65940 same-instant repeats (9.6%, normal for TBBO); 17 crossed/locked quotes (0.002%; 15 at the 17:00 CT reopen auction), exclude these in fill models)
+PASS  MBTH26.GLBX: 687808 trades (1967 same-instant repeats (0.3%, normal for TBBO))
+PASS  MBTJ26.GLBX: 29271 bars, 25178 in front window 2026-03-29..2026-04-26
+PASS  MBTJ26.GLBX: 527845 quotes (44422 same-instant repeats (8.4%, normal for TBBO); 12 crossed/locked quotes (0.002%; 12 at the 17:00 CT reopen auction), exclude these in fill models)
+PASS  MBTJ26.GLBX: 527845 trades (1326 same-instant repeats (0.3%, normal for TBBO))
+PASS  MBTK26.GLBX: 36058 bars, 31681 in front window 2026-04-26..2026-05-30
+PASS  MBTK26.GLBX: 538807 quotes (35975 same-instant repeats (6.7%, normal for TBBO); 16 crossed/locked quotes (0.003%; 16 at the 17:00 CT reopen auction), exclude these in fill models)
+PASS  MBTK26.GLBX: 538807 trades (1535 same-instant repeats (0.3%, normal for TBBO))
+PASS  MBTM26.GLBX: 33540 bars, 29277 in front window 2026-05-30..2026-06-27
+PASS  MBTM26.GLBX: 525906 quotes (36707 same-instant repeats (7.0%, normal for TBBO); 5 crossed/locked quotes (0.001%; 2 at the 17:00 CT reopen auction), exclude these in fill models)
+PASS  MBTM26.GLBX: 525906 trades (1305 same-instant repeats (0.2%, normal for TBBO))
+PASS  MBTN26.GLBX: 39697 bars, 35283 in front window 2026-06-27..2026-08-01
+PASS  MBTN26.GLBX: 465668 quotes (30806 same-instant repeats (6.6%, normal for TBBO); 618 crossed/locked quotes (0.133%; 7 at the 17:00 CT reopen auction), exclude these in fill models)
+PASS  MBTN26.GLBX: 465668 trades (1086 same-instant repeats (0.2%, normal for TBBO))
+PASS  MBTQ26.GLBX: 31714 bars, 27533 in front window 2026-08-01..2026-08-29
+PASS  MBTQ26.GLBX: 467720 quotes (29667 same-instant repeats (6.3%, normal for TBBO); 7 crossed/locked quotes (0.001%; 0 at the 17:00 CT reopen auction), exclude these in fill models)
+PASS  MBTQ26.GLBX: 467720 trades (1117 same-instant repeats (0.2%, normal for TBBO))
+PASS  MBTU26.GLBX: 33803 bars, 28338 in front window 2026-08-29..2026-09-26
+PASS  MBTU26.GLBX: 504524 quotes (33232 same-instant repeats (6.6%, normal for TBBO); 6 crossed/locked quotes (0.001%; 0 at the 17:00 CT reopen auction), exclude these in fill models)
+PASS  MBTU26.GLBX: 504524 trades (1142 same-instant repeats (0.2%, normal for TBBO))
+PASS  MBTV26.GLBX: 39257 bars, 34354 in front window 2026-09-26..2026-10-31
+PASS  MBTV26.GLBX: 429747 quotes (34321 same-instant repeats (8.0%, normal for TBBO); 7 crossed/locked quotes (0.002%; 0 at the 17:00 CT reopen auction), exclude these in fill models)
+PASS  MBTV26.GLBX: 429747 trades (998 same-instant repeats (0.2%, normal for TBBO))
+PASS  MBTX26.GLBX: 33415 bars, 29017 in front window 2026-10-31..2026-11-28
+PASS  MBTX26.GLBX: 413011 quotes (38847 same-instant repeats (9.4%, normal for TBBO); 2 crossed/locked quotes (0.000%; 0 at the 17:00 CT reopen auction), exclude these in fill models)
+PASS  MBTX26.GLBX: 413011 trades (715 same-instant repeats (0.2%, normal for TBBO))
+PASS  MBTZ26.GLBX: 7807 bars, 2800 in front window 2026-11-28..2026-12-01
+PASS  MBTZ26.GLBX: 63087 quotes (6053 same-instant repeats (9.6%, normal for TBBO); 1 crossed/locked quotes (0.002%; 0 at the 17:00 CT reopen auction), exclude these in fill models)
+PASS  MBTZ26.GLBX: 63087 trades (149 same-instant repeats (0.2%, normal for TBBO))
+PASS  MES: contract specs (x5, tick 0.25)
+PASS  MESM19.GLBX: 40076 bars, 40076 in front window 2019-05-06..2019-06-17
+PASS  MESU19.GLBX: 88593 bars, 86426 in front window 2019-06-17..2019-09-16
+PASS  MESZ19.GLBX: 89850 bars, 86729 in front window 2019-09-16..2019-12-16
+PASS  MESH20.GLBX: 86343 bars, 83419 in front window 2019-12-16..2020-03-16
+PASS  MESM20.GLBX: 89412 bars, 85899 in front window 2020-03-16..2020-06-15
+PASS  MESU20.GLBX: 91769 bars, 88151 in front window 2020-06-15..2020-09-14
+PASS  MESZ20.GLBX: 91712 bars, 88220 in front window 2020-09-14..2020-12-14
+PASS  MESH21.GLBX: 88613 bars, 85374 in front window 2020-12-14..2021-03-15
+PASS  MESM21.GLBX: 91710 bars, 87956 in front window 2021-03-15..2021-06-14
+PASS  MESU21.GLBX: 92225 bars, 88957 in front window 2021-06-14..2021-09-13
+PASS  MESZ21.GLBX: 92874 bars, 89153 in front window 2021-09-13..2021-12-13
+PASS  MESH22.GLBX: 91836 bars, 87885 in front window 2021-12-13..2022-03-14
+PASS  MESM22.GLBX: 92067 bars, 88080 in front window 2022-03-14..2022-06-13
+PASS  MESU22.GLBX: 95421 bars, 91738 in front window 2022-06-13..2022-09-14
+PASS  MESZ22.GLBX: 93309 bars, 89170 in front window 2022-09-14..2022-12-14
+PASS  MESH23.GLBX: 90651 bars, 86516 in front window 2022-12-14..2023-03-15
+PASS  MESM23.GLBX: 93148 bars, 88949 in front window 2023-03-15..2023-06-14
+PASS  MESU23.GLBX: 92753 bars, 88653 in front window 2023-06-14..2023-09-13
+PASS  MESZ23.GLBX: 93197 bars, 89092 in front window 2023-09-13..2023-12-13
+PASS  MESH24.GLBX: 90513 bars, 86430 in front window 2023-12-13..2024-03-13
+PASS  MESM24.GLBX: 99063 bars, 94893 in front window 2024-03-13..2024-06-19
+PASS  MESU24.GLBX: 92767 bars, 88694 in front window 2024-06-19..2024-09-18
+PASS  MESZ24.GLBX: 93237 bars, 89147 in front window 2024-09-18..2024-12-18
+PASS  MESH25.GLBX: 89942 bars, 85834 in front window 2024-12-18..2025-03-19
+PASS  MESM25.GLBX: 92217 bars, 88078 in front window 2025-03-19..2025-06-18
+PASS  MESU25.GLBX: 92887 bars, 88747 in front window 2025-06-18..2025-09-17
+PASS  MESZ25.GLBX: 92573 bars, 88526 in front window 2025-09-17..2025-12-17
+PASS  MESH26.GLBX: 90395 bars, 86292 in front window 2025-12-17..2026-03-18
+PASS  MESM26.GLBX: 93130 bars, 88995 in front window 2026-03-18..2026-06-17
+PASS  MESU26.GLBX: 93117 bars, 88978 in front window 2026-06-17..2026-09-16
+PASS  MESZ26.GLBX: 78060 bars, 73995 in front window 2026-09-16..2026-12-01
+PASS  MNQ: contract specs (x2, tick 0.25)
+PASS  MNQM19.GLBX: 41099 bars, 41098 in front window 2019-05-06..2019-06-19
+PASS  MNQU19.GLBX: 87789 bars, 84278 in front window 2019-06-19..2019-09-16
+PASS  MNQZ19.GLBX: 89843 bars, 87780 in front window 2019-09-16..2019-12-16
+PASS  MNQH20.GLBX: 86886 bars, 84634 in front window 2019-12-16..2020-03-16
+PASS  MNQM20.GLBX: 91388 bars, 88326 in front window 2020-03-16..2020-06-17
+PASS  MNQU20.GLBX: 92249 bars, 88154 in front window 2020-06-17..2020-09-16
+PASS  MNQZ20.GLBX: 89593 bars, 85498 in front window 2020-09-16..2020-12-14
+PASS  MNQH21.GLBX: 91529 bars, 88122 in front window 2020-12-14..2021-03-17
+PASS  MNQM21.GLBX: 89474 bars, 85319 in front window 2021-03-17..2021-06-14
+PASS  MNQU21.GLBX: 92302 bars, 89063 in front window 2021-06-14..2021-09-13
+PASS  MNQZ21.GLBX: 92872 bars, 89174 in front window 2021-09-13..2021-12-13
+PASS  MNQH22.GLBX: 94770 bars, 90660 in front window 2021-12-13..2022-03-16
+PASS  MNQM22.GLBX: 92280 bars, 88080 in front window 2022-03-16..2022-06-15
+PASS  MNQU22.GLBX: 93120 bars, 88980 in front window 2022-06-15..2022-09-14
+PASS  MNQZ22.GLBX: 93314 bars, 89174 in front window 2022-09-14..2022-12-14
+PASS  MNQH23.GLBX: 90656 bars, 86520 in front window 2022-12-14..2023-03-15
+PASS  MNQM23.GLBX: 93195 bars, 88995 in front window 2023-03-15..2023-06-14
+PASS  MNQU23.GLBX: 92879 bars, 88754 in front window 2023-06-14..2023-09-13
+PASS  MNQZ23.GLBX: 94668 bars, 90553 in front window 2023-09-13..2023-12-14
+PASS  MNQH24.GLBX: 89340 bars, 85140 in front window 2023-12-14..2024-03-13
+PASS  MNQM24.GLBX: 99171 bars, 94980 in front window 2024-03-13..2024-06-19
+PASS  MNQU24.GLBX: 92890 bars, 88755 in front window 2024-06-19..2024-09-18
+PASS  MNQZ24.GLBX: 94689 bars, 90554 in front window 2024-09-18..2024-12-19
+PASS  MNQH25.GLBX: 90045 bars, 85845 in front window 2024-12-19..2025-03-20
+PASS  MNQM25.GLBX: 90957 bars, 86697 in front window 2025-03-20..2025-06-18
+PASS  MNQU25.GLBX: 94274 bars, 90134 in front window 2025-06-18..2025-09-18
+PASS  MNQZ25.GLBX: 92790 bars, 88530 in front window 2025-09-18..2025-12-18
+PASS  MNQH26.GLBX: 90495 bars, 86295 in front window 2025-12-18..2026-03-19
+PASS  MNQM26.GLBX: 91875 bars, 87615 in front window 2026-03-19..2026-06-17
+PASS  MNQU26.GLBX: 94500 bars, 90360 in front window 2026-06-17..2026-09-17
+PASS  MNQZ26.GLBX: 76875 bars, 72615 in front window 2026-09-17..2026-12-01
+      gaps by reason: daily_halt 3008, degraded_data 3, early_close 24, holiday 163, known 23, weekend 931, weekend_thin 23
+WARN  2 dates with gaps on Databento-degraded days: 2020-06-30, 2026-03-13 (consider excluding them from backtests)
+PASS  no unexplained gaps
+0 failed, 1 warnings
+CATALOG VALID

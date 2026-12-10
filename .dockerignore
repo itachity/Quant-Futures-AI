@@ -1,17 +1,24 @@
+# Version control and tooling
 .git/
 .github/
+.gitignore
 .venv/
 venv/
 __pycache__/
 **/__pycache__/
+**/*.py[cod]
+**/*.egg-info/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .ipynb_checkpoints/
 .vscode/
 .idea/
 
-# Credentials
+# Credentials (never copied into an image)
 .env
 .env.*
+!.env.example
 config/api_keys*
 !config/api_keys.example.json
 config/secrets*
@@ -20,8 +27,12 @@ config/*.local.yaml
 config/*.local.yml
 secrets/
 credentials/
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
 
-# Local data
+# Local data and outputs (mount them as volumes instead)
 data/
 catalog/
 models/
@@ -29,15 +40,33 @@ checkpoints/
 logs/
 recordings/
 backtest_results/
+sandbox_results/
 experiments/results/
+experiments/artifacts/
 reports/generated/
+runs/
+mlruns/
+wandb/
+tmp/
+temp/
 
-# Large files
+# Large files anywhere
 **/*.dbn
 **/*.dbn.zst
+**/*.part
 **/*.parquet
+**/*.feather
+**/*.arrow
+**/*.db
+**/*.sqlite
 **/*.sqlite3
+**/*.sqlite3-*
 **/*.duckdb
+**/*.duckdb.wal
 **/*.pt
 **/*.pth
 **/*.ckpt
+**/*.onnx
+**/*.safetensors
+**/*.pkl
+**/*.npz

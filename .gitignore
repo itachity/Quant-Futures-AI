@@ -1,4 +1,22 @@
 # ============================================================
+# PYTHON AND ENVIRONMENT
+# ============================================================
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# ============================================================
 # QUANT-FUTURES-AI — PROJECT-SPECIFIC EXCLUSIONS
 # ============================================================
 
@@ -31,11 +49,19 @@
 # ------------------------------------------------------------
 # Databento historical market data
 # ------------------------------------------------------------
+# Everything under data/ stays local EXCEPT the small manifests
+# (what was bought, cost, checksums, contract maps, validation
+# reports) and the publisher list. They are a few KB, hold no
+# secrets, and record exactly what you paid for.
 
-/data/
+/data/*
+!/data/manifests/
+!/data/publishers_glbx.json
+/data/manifests/*.part
 
 *.dbn
 *.dbn.zst
+*.dbn.zst.part
 *.parquet
 *.feather
 *.arrow
@@ -123,6 +149,7 @@
 *.bak
 *.swp
 *.swo
+*.part
 
 # ------------------------------------------------------------
 # IDE and editor configurations
@@ -169,3 +196,4 @@ $RECYCLE.BIN/
 !uv.lock
 !.python-version
 !pyproject.toml
+!requirements.lock

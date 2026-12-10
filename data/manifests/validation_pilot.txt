@@ -1,0 +1,7 @@
+PASS  2 downloads recorded for MES
+PASS  MES: contract specs (x5, tick 0.25)
+PASS  MESZ26.GLBX: 6840 bars, 6840 in front window 2026-09-16..2026-12-01
+WARN  MESZ26.GLBX: front window starts/ends without data (first 2026-11-02 00:01:00+00:00, last 2026-11-06 22:00:00+00:00)
+PASS  no unexplained gaps
+0 failed, 1 warnings
+CATALOG VALID

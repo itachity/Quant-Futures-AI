@@ -1,0 +1,2217 @@
+{
+  "job": "bars_micro",
+  "created_at": "2026-12-10T05:48:44+00:00",
+  "total_est_usd": 26.2446,
+  "requests": [
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESM9"
+      ],
+      "start": "2019-05-06",
+      "end": "2019-06-17",
+      "root": "MES",
+      "raw_symbol": "MESM9",
+      "job": "bars_micro",
+      "key": "1ded8e9eae979ababaf1",
+      "est_cost_usd": 0.146309,
+      "est_bytes": 2244256,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESU9"
+      ],
+      "start": "2019-06-12",
+      "end": "2019-09-16",
+      "root": "MES",
+      "raw_symbol": "MESU9",
+      "job": "bars_micro",
+      "key": "aba300035207b9554a6a",
+      "est_cost_usd": 0.323434,
+      "est_bytes": 4961208,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESZ9"
+      ],
+      "start": "2019-09-11",
+      "end": "2019-12-16",
+      "root": "MES",
+      "raw_symbol": "MESZ9",
+      "job": "bars_micro",
+      "key": "eaf83f5c659410231674",
+      "est_cost_usd": 0.328023,
+      "est_bytes": 5031600,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESH0"
+      ],
+      "start": "2019-12-11",
+      "end": "2020-03-16",
+      "root": "MES",
+      "raw_symbol": "MESH0",
+      "job": "bars_micro",
+      "key": "f26f94d706d7dc4feb43",
+      "est_cost_usd": 0.31522,
+      "est_bytes": 4835208,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESM0"
+      ],
+      "start": "2020-03-11",
+      "end": "2020-06-15",
+      "root": "MES",
+      "raw_symbol": "MESM0",
+      "job": "bars_micro",
+      "key": "472db4eabbbea246a695",
+      "est_cost_usd": 0.326424,
+      "est_bytes": 5007072,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESU0"
+      ],
+      "start": "2020-06-10",
+      "end": "2020-09-14",
+      "root": "MES",
+      "raw_symbol": "MESU0",
+      "job": "bars_micro",
+      "key": "db2022ea11db40c15d67",
+      "est_cost_usd": 0.335029,
+      "est_bytes": 5139064,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESZ0"
+      ],
+      "start": "2020-09-09",
+      "end": "2020-12-14",
+      "root": "MES",
+      "raw_symbol": "MESZ0",
+      "job": "bars_micro",
+      "key": "76eb5a65220927614d8c",
+      "est_cost_usd": 0.334821,
+      "est_bytes": 5135872,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESH1"
+      ],
+      "start": "2020-12-09",
+      "end": "2021-03-15",
+      "root": "MES",
+      "raw_symbol": "MESH1",
+      "job": "bars_micro",
+      "key": "bab6e30880fd9fa51d56",
+      "est_cost_usd": 0.323507,
+      "est_bytes": 4962328,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESM1"
+      ],
+      "start": "2021-03-10",
+      "end": "2021-06-14",
+      "root": "MES",
+      "raw_symbol": "MESM1",
+      "job": "bars_micro",
+      "key": "63c17dd13c66921b8edd",
+      "est_cost_usd": 0.334813,
+      "est_bytes": 5135760,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESU1"
+      ],
+      "start": "2021-06-09",
+      "end": "2021-09-13",
+      "root": "MES",
+      "raw_symbol": "MESU1",
+      "job": "bars_micro",
+      "key": "bf873cdb4bbac3a8fd2c",
+      "est_cost_usd": 0.336694,
+      "est_bytes": 5164600,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESZ1"
+      ],
+      "start": "2021-09-08",
+      "end": "2021-12-13",
+      "root": "MES",
+      "raw_symbol": "MESZ1",
+      "job": "bars_micro",
+      "key": "a59bc1e2218a5b951b74",
+      "est_cost_usd": 0.339063,
+      "est_bytes": 5200944,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESH2"
+      ],
+      "start": "2021-12-08",
+      "end": "2022-03-14",
+      "root": "MES",
+      "raw_symbol": "MESH2",
+      "job": "bars_micro",
+      "key": "ffffe8a83e982b136a79",
+      "est_cost_usd": 0.335273,
+      "est_bytes": 5142816,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESM2"
+      ],
+      "start": "2022-03-09",
+      "end": "2022-06-13",
+      "root": "MES",
+      "raw_symbol": "MESM2",
+      "job": "bars_micro",
+      "key": "ee81df783c288d3ba0c4",
+      "est_cost_usd": 0.336117,
+      "est_bytes": 5155752,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESU2"
+      ],
+      "start": "2022-06-08",
+      "end": "2022-09-14",
+      "root": "MES",
+      "raw_symbol": "MESU2",
+      "job": "bars_micro",
+      "key": "3b437c0347df4954e882",
+      "est_cost_usd": 0.348362,
+      "est_bytes": 5343576,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESZ2"
+      ],
+      "start": "2022-09-09",
+      "end": "2022-12-14",
+      "root": "MES",
+      "raw_symbol": "MESZ2",
+      "job": "bars_micro",
+      "key": "1a390fc8c0896ea7a102",
+      "est_cost_usd": 0.340651,
+      "est_bytes": 5225304,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESH3"
+      ],
+      "start": "2022-12-09",
+      "end": "2023-03-15",
+      "root": "MES",
+      "raw_symbol": "MESH3",
+      "job": "bars_micro",
+      "key": "796aa8ab7524e73c9c2d",
+      "est_cost_usd": 0.330947,
+      "est_bytes": 5076456,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESM3"
+      ],
+      "start": "2023-03-10",
+      "end": "2023-06-14",
+      "root": "MES",
+      "raw_symbol": "MESM3",
+      "job": "bars_micro",
+      "key": "647d644ae0f6f17064cd",
+      "est_cost_usd": 0.340063,
+      "est_bytes": 5216288,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESU3"
+      ],
+      "start": "2023-06-09",
+      "end": "2023-09-13",
+      "root": "MES",
+      "raw_symbol": "MESU3",
+      "job": "bars_micro",
+      "key": "8e260e895fbe8d4375b8",
+      "est_cost_usd": 0.338621,
+      "est_bytes": 5194168,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESZ3"
+      ],
+      "start": "2023-09-08",
+      "end": "2023-12-13",
+      "root": "MES",
+      "raw_symbol": "MESZ3",
+      "job": "bars_micro",
+      "key": "2b8c44bee28149e7d3e8",
+      "est_cost_usd": 0.340242,
+      "est_bytes": 5219032,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESH4"
+      ],
+      "start": "2023-12-08",
+      "end": "2024-03-13",
+      "root": "MES",
+      "raw_symbol": "MESH4",
+      "job": "bars_micro",
+      "key": "22b3b1805456fb237515",
+      "est_cost_usd": 0.330443,
+      "est_bytes": 5068728,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESM4"
+      ],
+      "start": "2024-03-08",
+      "end": "2024-06-19",
+      "root": "MES",
+      "raw_symbol": "MESM4",
+      "job": "bars_micro",
+      "key": "7cc2a031e8a109d3622f",
+      "est_cost_usd": 0.361658,
+      "est_bytes": 5547528,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESU4"
+      ],
+      "start": "2024-06-14",
+      "end": "2024-09-18",
+      "root": "MES",
+      "raw_symbol": "MESU4",
+      "job": "bars_micro",
+      "key": "c65da5c3f3c7a8360d27",
+      "est_cost_usd": 0.338672,
+      "est_bytes": 5194952,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESZ4"
+      ],
+      "start": "2024-09-13",
+      "end": "2024-12-18",
+      "root": "MES",
+      "raw_symbol": "MESZ4",
+      "job": "bars_micro",
+      "key": "f6f248e75562e5d8d5c4",
+      "est_cost_usd": 0.340388,
+      "est_bytes": 5221272,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESH5"
+      ],
+      "start": "2024-12-13",
+      "end": "2025-03-19",
+      "root": "MES",
+      "raw_symbol": "MESH5",
+      "job": "bars_micro",
+      "key": "0e5cca16ccc37cfa84a4",
+      "est_cost_usd": 0.328359,
+      "est_bytes": 5036752,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESM5"
+      ],
+      "start": "2025-03-14",
+      "end": "2025-06-18",
+      "root": "MES",
+      "raw_symbol": "MESM5",
+      "job": "bars_micro",
+      "key": "684a5b1ed201048482b5",
+      "est_cost_usd": 0.336664,
+      "est_bytes": 5164152,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESU5"
+      ],
+      "start": "2025-06-13",
+      "end": "2025-09-17",
+      "root": "MES",
+      "raw_symbol": "MESU5",
+      "job": "bars_micro",
+      "key": "edd107d2b741eb39c236",
+      "est_cost_usd": 0.33911,
+      "est_bytes": 5201672,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESZ5"
+      ],
+      "start": "2025-09-12",
+      "end": "2025-12-17",
+      "root": "MES",
+      "raw_symbol": "MESZ5",
+      "job": "bars_micro",
+      "key": "c964de2c83b51deb752c",
+      "est_cost_usd": 0.337964,
+      "est_bytes": 5184088,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESH6"
+      ],
+      "start": "2025-12-12",
+      "end": "2026-03-18",
+      "root": "MES",
+      "raw_symbol": "MESH6",
+      "job": "bars_micro",
+      "key": "3a17663deba7f6b5e47a",
+      "est_cost_usd": 0.330013,
+      "est_bytes": 5062120,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESM6"
+      ],
+      "start": "2026-03-13",
+      "end": "2026-06-17",
+      "root": "MES",
+      "raw_symbol": "MESM6",
+      "job": "bars_micro",
+      "key": "c9b004370ee0a6fdccac",
+      "est_cost_usd": 0.339998,
+      "est_bytes": 5215280,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESU6"
+      ],
+      "start": "2026-06-12",
+      "end": "2026-09-16",
+      "root": "MES",
+      "raw_symbol": "MESU6",
+      "job": "bars_micro",
+      "key": "fc46f782bbc8094d39b6",
+      "est_cost_usd": 0.33995,
+      "est_bytes": 5214552,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MESZ6"
+      ],
+      "start": "2026-09-11",
+      "end": "2026-12-01",
+      "root": "MES",
+      "raw_symbol": "MESZ6",
+      "job": "bars_micro",
+      "key": "3bedd1b7a4968bfd7a05",
+      "est_cost_usd": 0.28498,
+      "est_bytes": 4371360,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQM9"
+      ],
+      "start": "2019-05-06",
+      "end": "2019-06-19",
+      "root": "MNQ",
+      "raw_symbol": "MNQM9",
+      "job": "bars_micro",
+      "key": "056a6ec2025a89ed0ee3",
+      "est_cost_usd": 0.150044,
+      "est_bytes": 2301544,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQU9"
+      ],
+      "start": "2019-06-14",
+      "end": "2019-09-16",
+      "root": "MNQ",
+      "raw_symbol": "MNQU9",
+      "job": "bars_micro",
+      "key": "450c64484c043667d731",
+      "est_cost_usd": 0.320499,
+      "est_bytes": 4916184,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQZ9"
+      ],
+      "start": "2019-09-11",
+      "end": "2019-12-16",
+      "root": "MNQ",
+      "raw_symbol": "MNQZ9",
+      "job": "bars_micro",
+      "key": "544fc759464622eda80c",
+      "est_cost_usd": 0.327997,
+      "est_bytes": 5031208,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQH0"
+      ],
+      "start": "2019-12-11",
+      "end": "2020-03-16",
+      "root": "MNQ",
+      "raw_symbol": "MNQH0",
+      "job": "bars_micro",
+      "key": "1943ff7b356efddf9e33",
+      "est_cost_usd": 0.317202,
+      "est_bytes": 4865616,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQM0"
+      ],
+      "start": "2020-03-11",
+      "end": "2020-06-17",
+      "root": "MNQ",
+      "raw_symbol": "MNQM0",
+      "job": "bars_micro",
+      "key": "c38b4ae428338371bff5",
+      "est_cost_usd": 0.333638,
+      "est_bytes": 5117728,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQU0"
+      ],
+      "start": "2020-06-12",
+      "end": "2020-09-16",
+      "root": "MNQ",
+      "raw_symbol": "MNQU0",
+      "job": "bars_micro",
+      "key": "fc049e1315692698d383",
+      "est_cost_usd": 0.336781,
+      "est_bytes": 5165944,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQZ0"
+      ],
+      "start": "2020-09-11",
+      "end": "2020-12-14",
+      "root": "MNQ",
+      "raw_symbol": "MNQZ0",
+      "job": "bars_micro",
+      "key": "51f224d3faef93fd9c2a",
+      "est_cost_usd": 0.327085,
+      "est_bytes": 5017208,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQH1"
+      ],
+      "start": "2020-12-09",
+      "end": "2021-03-17",
+      "root": "MNQ",
+      "raw_symbol": "MNQH1",
+      "job": "bars_micro",
+      "key": "2fa4cd36bd7f201f0943",
+      "est_cost_usd": 0.334153,
+      "est_bytes": 5125624,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQM1"
+      ],
+      "start": "2021-03-12",
+      "end": "2021-06-14",
+      "root": "MNQ",
+      "raw_symbol": "MNQM1",
+      "job": "bars_micro",
+      "key": "91ba8430fd59586dc9f6",
+      "est_cost_usd": 0.32665,
+      "est_bytes": 5010544,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQU1"
+      ],
+      "start": "2021-06-09",
+      "end": "2021-09-13",
+      "root": "MNQ",
+      "raw_symbol": "MNQU1",
+      "job": "bars_micro",
+      "key": "d7178827903947005bc7",
+      "est_cost_usd": 0.336975,
+      "est_bytes": 5168912,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQZ1"
+      ],
+      "start": "2021-09-08",
+      "end": "2021-12-13",
+      "root": "MNQ",
+      "raw_symbol": "MNQZ1",
+      "job": "bars_micro",
+      "key": "d3e0d086fc1443036f58",
+      "est_cost_usd": 0.339056,
+      "est_bytes": 5200832,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQH2"
+      ],
+      "start": "2021-12-08",
+      "end": "2022-03-16",
+      "root": "MNQ",
+      "raw_symbol": "MNQH2",
+      "job": "bars_micro",
+      "key": "ae0e43965bbb188fec0f",
+      "est_cost_usd": 0.345985,
+      "est_bytes": 5307120,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQM2"
+      ],
+      "start": "2022-03-11",
+      "end": "2022-06-15",
+      "root": "MNQ",
+      "raw_symbol": "MNQM2",
+      "job": "bars_micro",
+      "key": "7a85db714aa46ca24879",
+      "est_cost_usd": 0.336894,
+      "est_bytes": 5167680,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQU2"
+      ],
+      "start": "2022-06-10",
+      "end": "2022-09-14",
+      "root": "MNQ",
+      "raw_symbol": "MNQU2",
+      "job": "bars_micro",
+      "key": "6d0099aedb7b061b06c1",
+      "est_cost_usd": 0.339961,
+      "est_bytes": 5214720,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQZ2"
+      ],
+      "start": "2022-09-09",
+      "end": "2022-12-14",
+      "root": "MNQ",
+      "raw_symbol": "MNQZ2",
+      "job": "bars_micro",
+      "key": "6da9d10dadf28cbea0d6",
+      "est_cost_usd": 0.340669,
+      "est_bytes": 5225584,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQH3"
+      ],
+      "start": "2022-12-09",
+      "end": "2023-03-15",
+      "root": "MNQ",
+      "raw_symbol": "MNQH3",
+      "job": "bars_micro",
+      "key": "83e9c492f57cceee9c3e",
+      "est_cost_usd": 0.330966,
+      "est_bytes": 5076736,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQM3"
+      ],
+      "start": "2023-03-10",
+      "end": "2023-06-14",
+      "root": "MNQ",
+      "raw_symbol": "MNQM3",
+      "job": "bars_micro",
+      "key": "88a7aa5afbc153dd484c",
+      "est_cost_usd": 0.340235,
+      "est_bytes": 5218920,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQU3"
+      ],
+      "start": "2023-06-09",
+      "end": "2023-09-13",
+      "root": "MNQ",
+      "raw_symbol": "MNQU3",
+      "job": "bars_micro",
+      "key": "50839ed0defc76e1a41b",
+      "est_cost_usd": 0.339081,
+      "est_bytes": 5201224,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQZ3"
+      ],
+      "start": "2023-09-08",
+      "end": "2023-12-14",
+      "root": "MNQ",
+      "raw_symbol": "MNQZ3",
+      "job": "bars_micro",
+      "key": "5473353692a6cc35e79b",
+      "est_cost_usd": 0.345612,
+      "est_bytes": 5301408,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQH4"
+      ],
+      "start": "2023-12-09",
+      "end": "2024-03-13",
+      "root": "MNQ",
+      "raw_symbol": "MNQH4",
+      "job": "bars_micro",
+      "key": "db6e561d66e7eed7076b",
+      "est_cost_usd": 0.326161,
+      "est_bytes": 5003040,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQM4"
+      ],
+      "start": "2024-03-08",
+      "end": "2024-06-19",
+      "root": "MNQ",
+      "raw_symbol": "MNQM4",
+      "job": "bars_micro",
+      "key": "e4f02172696e53947499",
+      "est_cost_usd": 0.362052,
+      "est_bytes": 5553576,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQU4"
+      ],
+      "start": "2024-06-14",
+      "end": "2024-09-18",
+      "root": "MNQ",
+      "raw_symbol": "MNQU4",
+      "job": "bars_micro",
+      "key": "ca6c963d3677a076e672",
+      "est_cost_usd": 0.339121,
+      "est_bytes": 5201840,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQZ4"
+      ],
+      "start": "2024-09-13",
+      "end": "2024-12-19",
+      "root": "MNQ",
+      "raw_symbol": "MNQZ4",
+      "job": "bars_micro",
+      "key": "9adafa41829fe1b6fdbb",
+      "est_cost_usd": 0.345689,
+      "est_bytes": 5302584,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQH5"
+      ],
+      "start": "2024-12-14",
+      "end": "2025-03-20",
+      "root": "MNQ",
+      "raw_symbol": "MNQH5",
+      "job": "bars_micro",
+      "key": "2943a7da192c29162fe8",
+      "est_cost_usd": 0.328735,
+      "est_bytes": 5042520,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQM5"
+      ],
+      "start": "2025-03-15",
+      "end": "2025-06-18",
+      "root": "MNQ",
+      "raw_symbol": "MNQM5",
+      "job": "bars_micro",
+      "key": "e98fb763c25a59c56fe6",
+      "est_cost_usd": 0.332064,
+      "est_bytes": 5093592,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQU5"
+      ],
+      "start": "2025-06-13",
+      "end": "2025-09-18",
+      "root": "MNQ",
+      "raw_symbol": "MNQU5",
+      "job": "bars_micro",
+      "key": "3da1cd4e9743a977e03a",
+      "est_cost_usd": 0.344174,
+      "est_bytes": 5279344,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQZ5"
+      ],
+      "start": "2025-09-13",
+      "end": "2025-12-18",
+      "root": "MNQ",
+      "raw_symbol": "MNQZ5",
+      "job": "bars_micro",
+      "key": "40ab15080e71692f75f4",
+      "est_cost_usd": 0.338756,
+      "est_bytes": 5196240,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQH6"
+      ],
+      "start": "2025-12-13",
+      "end": "2026-03-19",
+      "root": "MNQ",
+      "raw_symbol": "MNQH6",
+      "job": "bars_micro",
+      "key": "06e7c2127a3a64787ce8",
+      "est_cost_usd": 0.330378,
+      "est_bytes": 5067720,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQM6"
+      ],
+      "start": "2026-03-14",
+      "end": "2026-06-17",
+      "root": "MNQ",
+      "raw_symbol": "MNQM6",
+      "job": "bars_micro",
+      "key": "f68aeece29a099ba3f68",
+      "est_cost_usd": 0.335416,
+      "est_bytes": 5145000,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQU6"
+      ],
+      "start": "2026-06-12",
+      "end": "2026-09-17",
+      "root": "MNQ",
+      "raw_symbol": "MNQU6",
+      "job": "bars_micro",
+      "key": "54c932a5c35fe20c57ad",
+      "est_cost_usd": 0.344999,
+      "est_bytes": 5292000,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MNQZ6"
+      ],
+      "start": "2026-09-12",
+      "end": "2026-12-01",
+      "root": "MNQ",
+      "raw_symbol": "MNQZ6",
+      "job": "bars_micro",
+      "key": "8472ab27946514134178",
+      "est_cost_usd": 0.280654,
+      "est_bytes": 4305000,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTK1"
+      ],
+      "start": "2021-05-03",
+      "end": "2021-05-30",
+      "root": "MBT",
+      "raw_symbol": "MBTK1",
+      "job": "bars_micro",
+      "key": "1e103162e3764988b825",
+      "est_cost_usd": 0.068204,
+      "est_bytes": 1046192,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTM1"
+      ],
+      "start": "2021-05-25",
+      "end": "2021-06-27",
+      "root": "MBT",
+      "raw_symbol": "MBTM1",
+      "job": "bars_micro",
+      "key": "1308ac551e9a16ce61c5",
+      "est_cost_usd": 0.073023,
+      "est_bytes": 1120112,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTN1"
+      ],
+      "start": "2021-06-22",
+      "end": "2021-08-01",
+      "root": "MBT",
+      "raw_symbol": "MBTN1",
+      "job": "bars_micro",
+      "key": "948ee8278d22482eda96",
+      "est_cost_usd": 0.078893,
+      "est_bytes": 1210160,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTQ1"
+      ],
+      "start": "2021-07-27",
+      "end": "2021-08-29",
+      "root": "MBT",
+      "raw_symbol": "MBTQ1",
+      "job": "bars_micro",
+      "key": "070f09b41dd08c5155e9",
+      "est_cost_usd": 0.063692,
+      "est_bytes": 976976,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTU1"
+      ],
+      "start": "2021-08-24",
+      "end": "2021-09-26",
+      "root": "MBT",
+      "raw_symbol": "MBTU1",
+      "job": "bars_micro",
+      "key": "9773145638002121eac7",
+      "est_cost_usd": 0.062253,
+      "est_bytes": 954912,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTV1"
+      ],
+      "start": "2021-09-21",
+      "end": "2021-10-31",
+      "root": "MBT",
+      "raw_symbol": "MBTV1",
+      "job": "bars_micro",
+      "key": "b3fa94c721c1dadb3ec8",
+      "est_cost_usd": 0.099582,
+      "est_bytes": 1527512,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTX1"
+      ],
+      "start": "2021-10-26",
+      "end": "2021-11-28",
+      "root": "MBT",
+      "raw_symbol": "MBTX1",
+      "job": "bars_micro",
+      "key": "96d68884cd2da4a5786d",
+      "est_cost_usd": 0.079394,
+      "est_bytes": 1217832,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTZ1"
+      ],
+      "start": "2021-11-23",
+      "end": "2022-01-02",
+      "root": "MBT",
+      "raw_symbol": "MBTZ1",
+      "job": "bars_micro",
+      "key": "913a6bd4dc39a0092149",
+      "est_cost_usd": 0.08514,
+      "est_bytes": 1305976,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTF2"
+      ],
+      "start": "2021-12-28",
+      "end": "2022-01-30",
+      "root": "MBT",
+      "raw_symbol": "MBTF2",
+      "job": "bars_micro",
+      "key": "aeedee9690e1657c5a0c",
+      "est_cost_usd": 0.068649,
+      "est_bytes": 1053024,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTG2"
+      ],
+      "start": "2022-01-25",
+      "end": "2022-02-27",
+      "root": "MBT",
+      "raw_symbol": "MBTG2",
+      "job": "bars_micro",
+      "key": "f176541f0742b777561c",
+      "est_cost_usd": 0.070749,
+      "est_bytes": 1085224,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTH2"
+      ],
+      "start": "2022-02-22",
+      "end": "2022-03-27",
+      "root": "MBT",
+      "raw_symbol": "MBTH2",
+      "job": "bars_micro",
+      "key": "6eb2f81fc475727aebd1",
+      "est_cost_usd": 0.071581,
+      "est_bytes": 1097992,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTJ2"
+      ],
+      "start": "2022-03-22",
+      "end": "2022-05-01",
+      "root": "MBT",
+      "raw_symbol": "MBTJ2",
+      "job": "bars_micro",
+      "key": "ee190f2a3d3a36bc6883",
+      "est_cost_usd": 0.075064,
+      "est_bytes": 1151416,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTK2"
+      ],
+      "start": "2022-04-26",
+      "end": "2022-05-29",
+      "root": "MBT",
+      "raw_symbol": "MBTK2",
+      "job": "bars_micro",
+      "key": "bbbba03a0d6553b5c324",
+      "est_cost_usd": 0.06632,
+      "est_bytes": 1017296,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTM2"
+      ],
+      "start": "2022-05-24",
+      "end": "2022-06-26",
+      "root": "MBT",
+      "raw_symbol": "MBTM2",
+      "job": "bars_micro",
+      "key": "f1edba2b0498077a7ad1",
+      "est_cost_usd": 0.062735,
+      "est_bytes": 962304,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTN2"
+      ],
+      "start": "2022-06-21",
+      "end": "2022-07-31",
+      "root": "MBT",
+      "raw_symbol": "MBTN2",
+      "job": "bars_micro",
+      "key": "bb577fcedaa36c27721e",
+      "est_cost_usd": 0.065882,
+      "est_bytes": 1010576,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTQ2"
+      ],
+      "start": "2022-07-26",
+      "end": "2022-08-28",
+      "root": "MBT",
+      "raw_symbol": "MBTQ2",
+      "job": "bars_micro",
+      "key": "ac0d6d9c9ae19f01c283",
+      "est_cost_usd": 0.04776,
+      "est_bytes": 732592,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTU2"
+      ],
+      "start": "2022-08-23",
+      "end": "2022-10-02",
+      "root": "MBT",
+      "raw_symbol": "MBTU2",
+      "job": "bars_micro",
+      "key": "6e20f076d2ee4ce4e51a",
+      "est_cost_usd": 0.059249,
+      "est_bytes": 908824,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTV2"
+      ],
+      "start": "2022-09-27",
+      "end": "2022-10-30",
+      "root": "MBT",
+      "raw_symbol": "MBTV2",
+      "job": "bars_micro",
+      "key": "63ab71526d3fdc0f96c8",
+      "est_cost_usd": 0.046898,
+      "est_bytes": 719376,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTX2"
+      ],
+      "start": "2022-10-25",
+      "end": "2022-11-27",
+      "root": "MBT",
+      "raw_symbol": "MBTX2",
+      "job": "bars_micro",
+      "key": "eff7a76936148d5c5b6c",
+      "est_cost_usd": 0.053407,
+      "est_bytes": 819224,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTZ2"
+      ],
+      "start": "2022-11-22",
+      "end": "2023-01-01",
+      "root": "MBT",
+      "raw_symbol": "MBTZ2",
+      "job": "bars_micro",
+      "key": "95fbf4134401ffb0fe4d",
+      "est_cost_usd": 0.041404,
+      "est_bytes": 635096,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTF3"
+      ],
+      "start": "2022-12-27",
+      "end": "2023-01-29",
+      "root": "MBT",
+      "raw_symbol": "MBTF3",
+      "job": "bars_micro",
+      "key": "ea7b42e2d23323466b25",
+      "est_cost_usd": 0.036592,
+      "est_bytes": 561288,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTG3"
+      ],
+      "start": "2023-01-24",
+      "end": "2023-02-26",
+      "root": "MBT",
+      "raw_symbol": "MBTG3",
+      "job": "bars_micro",
+      "key": "ae2e9fc0d7aaf823e89b",
+      "est_cost_usd": 0.048106,
+      "est_bytes": 737912,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTH3"
+      ],
+      "start": "2023-02-21",
+      "end": "2023-04-02",
+      "root": "MBT",
+      "raw_symbol": "MBTH3",
+      "job": "bars_micro",
+      "key": "3f007f3f243ed480a3b8",
+      "est_cost_usd": 0.067445,
+      "est_bytes": 1034544,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTJ3"
+      ],
+      "start": "2023-03-28",
+      "end": "2023-04-30",
+      "root": "MBT",
+      "raw_symbol": "MBTJ3",
+      "job": "bars_micro",
+      "key": "fa5eb189d5bfcf415da2",
+      "est_cost_usd": 0.055466,
+      "est_bytes": 850808,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTK3"
+      ],
+      "start": "2023-04-25",
+      "end": "2023-05-28",
+      "root": "MBT",
+      "raw_symbol": "MBTK3",
+      "job": "bars_micro",
+      "key": "89a3d57e72a22c48caa4",
+      "est_cost_usd": 0.055711,
+      "est_bytes": 854560,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTM3"
+      ],
+      "start": "2023-05-23",
+      "end": "2023-07-02",
+      "root": "MBT",
+      "raw_symbol": "MBTM3",
+      "job": "bars_micro",
+      "key": "a942c29ac82d527e283e",
+      "est_cost_usd": 0.065459,
+      "est_bytes": 1004080,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTN3"
+      ],
+      "start": "2023-06-27",
+      "end": "2023-07-30",
+      "root": "MBT",
+      "raw_symbol": "MBTN3",
+      "job": "bars_micro",
+      "key": "c387715f679f4f26d5ca",
+      "est_cost_usd": 0.052674,
+      "est_bytes": 807968,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTQ3"
+      ],
+      "start": "2023-07-25",
+      "end": "2023-08-27",
+      "root": "MBT",
+      "raw_symbol": "MBTQ3",
+      "job": "bars_micro",
+      "key": "891203322b41bd8fb4e6",
+      "est_cost_usd": 0.036387,
+      "est_bytes": 558152,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTU3"
+      ],
+      "start": "2023-08-22",
+      "end": "2023-10-01",
+      "root": "MBT",
+      "raw_symbol": "MBTU3",
+      "job": "bars_micro",
+      "key": "9a9358cc54bf0ffe0467",
+      "est_cost_usd": 0.043952,
+      "est_bytes": 674184,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTV3"
+      ],
+      "start": "2023-09-26",
+      "end": "2023-10-29",
+      "root": "MBT",
+      "raw_symbol": "MBTV3",
+      "job": "bars_micro",
+      "key": "161fe3a372b893c2ed03",
+      "est_cost_usd": 0.043014,
+      "est_bytes": 659792,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTX3"
+      ],
+      "start": "2023-10-24",
+      "end": "2023-11-26",
+      "root": "MBT",
+      "raw_symbol": "MBTX3",
+      "job": "bars_micro",
+      "key": "c3545c99990181eb6c75",
+      "est_cost_usd": 0.053604,
+      "est_bytes": 822248,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTZ3"
+      ],
+      "start": "2023-11-21",
+      "end": "2023-12-31",
+      "root": "MBT",
+      "raw_symbol": "MBTZ3",
+      "job": "bars_micro",
+      "key": "bb6f1094b8b37e8ebee3",
+      "est_cost_usd": 0.07583,
+      "est_bytes": 1163176,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTF4"
+      ],
+      "start": "2023-12-26",
+      "end": "2024-01-28",
+      "root": "MBT",
+      "raw_symbol": "MBTF4",
+      "job": "bars_micro",
+      "key": "3b4a0c76eef83b6e19a4",
+      "est_cost_usd": 0.068397,
+      "est_bytes": 1049160,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTG4"
+      ],
+      "start": "2024-01-23",
+      "end": "2024-02-25",
+      "root": "MBT",
+      "raw_symbol": "MBTG4",
+      "job": "bars_micro",
+      "key": "ecae3fc47abf7969818e",
+      "est_cost_usd": 0.068043,
+      "est_bytes": 1043728,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTH4"
+      ],
+      "start": "2024-02-20",
+      "end": "2024-03-29",
+      "root": "MBT",
+      "raw_symbol": "MBTH4",
+      "job": "bars_micro",
+      "key": "f1b4359910e653e2e4dd",
+      "est_cost_usd": 0.115671,
+      "est_bytes": 1774304,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTJ4"
+      ],
+      "start": "2024-03-24",
+      "end": "2024-04-28",
+      "root": "MBT",
+      "raw_symbol": "MBTJ4",
+      "job": "bars_micro",
+      "key": "1716482cb29b647ba510",
+      "est_cost_usd": 0.09526,
+      "est_bytes": 1461208,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTK4"
+      ],
+      "start": "2024-04-23",
+      "end": "2024-06-02",
+      "root": "MBT",
+      "raw_symbol": "MBTK4",
+      "job": "bars_micro",
+      "key": "0a75aa6ed5f9ce2aa710",
+      "est_cost_usd": 0.112623,
+      "est_bytes": 1727544,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTM4"
+      ],
+      "start": "2024-05-28",
+      "end": "2024-06-30",
+      "root": "MBT",
+      "raw_symbol": "MBTM4",
+      "job": "bars_micro",
+      "key": "eb431687678368b7a82f",
+      "est_cost_usd": 0.089149,
+      "est_bytes": 1367464,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTN4"
+      ],
+      "start": "2024-06-25",
+      "end": "2024-07-28",
+      "root": "MBT",
+      "raw_symbol": "MBTN4",
+      "job": "bars_micro",
+      "key": "7a09bdd8d1b25bd542c0",
+      "est_cost_usd": 0.089656,
+      "est_bytes": 1375248,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTQ4"
+      ],
+      "start": "2024-07-23",
+      "end": "2024-09-01",
+      "root": "MBT",
+      "raw_symbol": "MBTQ4",
+      "job": "bars_micro",
+      "key": "26d276ff5242f1b072f1",
+      "est_cost_usd": 0.114025,
+      "est_bytes": 1749048,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTU4"
+      ],
+      "start": "2024-08-27",
+      "end": "2024-09-29",
+      "root": "MBT",
+      "raw_symbol": "MBTU4",
+      "job": "bars_micro",
+      "key": "b68bae712984e463daf8",
+      "est_cost_usd": 0.090678,
+      "est_bytes": 1390928,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTV4"
+      ],
+      "start": "2024-09-24",
+      "end": "2024-10-27",
+      "root": "MBT",
+      "raw_symbol": "MBTV4",
+      "job": "bars_micro",
+      "key": "0ec553b5b57fb4955a44",
+      "est_cost_usd": 0.095709,
+      "est_bytes": 1468096,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTX4"
+      ],
+      "start": "2024-10-22",
+      "end": "2024-12-01",
+      "root": "MBT",
+      "raw_symbol": "MBTX4",
+      "job": "bars_micro",
+      "key": "7d115963b78ee81d713f",
+      "est_cost_usd": 0.126076,
+      "est_bytes": 1933904,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTZ4"
+      ],
+      "start": "2024-11-26",
+      "end": "2024-12-29",
+      "root": "MBT",
+      "raw_symbol": "MBTZ4",
+      "job": "bars_micro",
+      "key": "b77805758d8546b9af8d",
+      "est_cost_usd": 0.103142,
+      "est_bytes": 1582112,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTF5"
+      ],
+      "start": "2024-12-24",
+      "end": "2025-02-02",
+      "root": "MBT",
+      "raw_symbol": "MBTF5",
+      "job": "bars_micro",
+      "key": "d8c3aeb425b86adc96ce",
+      "est_cost_usd": 0.12137,
+      "est_bytes": 1861720,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTG5"
+      ],
+      "start": "2025-01-28",
+      "end": "2025-03-02",
+      "root": "MBT",
+      "raw_symbol": "MBTG5",
+      "job": "bars_micro",
+      "key": "62fc7327d0b3b2a2206c",
+      "est_cost_usd": 0.107362,
+      "est_bytes": 1646848,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTH5"
+      ],
+      "start": "2025-02-25",
+      "end": "2025-03-30",
+      "root": "MBT",
+      "raw_symbol": "MBTH5",
+      "job": "bars_micro",
+      "key": "e591992c0c818f2caa65",
+      "est_cost_usd": 0.110805,
+      "est_bytes": 1699656,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTJ5"
+      ],
+      "start": "2025-03-25",
+      "end": "2025-04-27",
+      "root": "MBT",
+      "raw_symbol": "MBTJ5",
+      "job": "bars_micro",
+      "key": "0a8e39000b3a502d25b0",
+      "est_cost_usd": 0.101817,
+      "est_bytes": 1561784,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTK5"
+      ],
+      "start": "2025-04-22",
+      "end": "2025-06-01",
+      "root": "MBT",
+      "raw_symbol": "MBTK5",
+      "job": "bars_micro",
+      "key": "c7c785424903a48c8064",
+      "est_cost_usd": 0.130099,
+      "est_bytes": 1995616,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTM5"
+      ],
+      "start": "2025-05-27",
+      "end": "2025-06-29",
+      "root": "MBT",
+      "raw_symbol": "MBTM5",
+      "job": "bars_micro",
+      "key": "62cf1ce27a07998a6011",
+      "est_cost_usd": 0.105719,
+      "est_bytes": 1621648,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTN5"
+      ],
+      "start": "2025-06-24",
+      "end": "2025-07-27",
+      "root": "MBT",
+      "raw_symbol": "MBTN5",
+      "job": "bars_micro",
+      "key": "b2ecc82a8e64f49bf2cd",
+      "est_cost_usd": 0.106205,
+      "est_bytes": 1629096,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTQ5"
+      ],
+      "start": "2025-07-22",
+      "end": "2025-08-31",
+      "root": "MBT",
+      "raw_symbol": "MBTQ5",
+      "job": "bars_micro",
+      "key": "bb2a435fad2f5289518f",
+      "est_cost_usd": 0.133626,
+      "est_bytes": 2049712,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTU5"
+      ],
+      "start": "2025-08-26",
+      "end": "2025-09-28",
+      "root": "MBT",
+      "raw_symbol": "MBTU5",
+      "job": "bars_micro",
+      "key": "ce645a6e8ae8c4de9908",
+      "est_cost_usd": 0.108658,
+      "est_bytes": 1666728,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTV5"
+      ],
+      "start": "2025-09-23",
+      "end": "2025-11-02",
+      "root": "MBT",
+      "raw_symbol": "MBTV5",
+      "job": "bars_micro",
+      "key": "88b69f24aea795dbab4e",
+      "est_cost_usd": 0.135842,
+      "est_bytes": 2083704,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTX5"
+      ],
+      "start": "2025-10-28",
+      "end": "2025-11-30",
+      "root": "MBT",
+      "raw_symbol": "MBTX5",
+      "job": "bars_micro",
+      "key": "169457259caac475cd56",
+      "est_cost_usd": 0.109819,
+      "est_bytes": 1684536,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTZ5"
+      ],
+      "start": "2025-11-25",
+      "end": "2025-12-28",
+      "root": "MBT",
+      "raw_symbol": "MBTZ5",
+      "job": "bars_micro",
+      "key": "e6c1d5396e3a991bc4b7",
+      "est_cost_usd": 0.103744,
+      "est_bytes": 1591352,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTF6"
+      ],
+      "start": "2025-12-23",
+      "end": "2026-02-01",
+      "root": "MBT",
+      "raw_symbol": "MBTF6",
+      "job": "bars_micro",
+      "key": "1d8454f0dd7c144c4b2d",
+      "est_cost_usd": 0.124525,
+      "est_bytes": 1910104,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTG6"
+      ],
+      "start": "2026-01-27",
+      "end": "2026-03-01",
+      "root": "MBT",
+      "raw_symbol": "MBTG6",
+      "job": "bars_micro",
+      "key": "20de3ee34e78395fad1f",
+      "est_cost_usd": 0.112539,
+      "est_bytes": 1726256,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTH6"
+      ],
+      "start": "2026-02-24",
+      "end": "2026-03-29",
+      "root": "MBT",
+      "raw_symbol": "MBTH6",
+      "job": "bars_micro",
+      "key": "42ad02b9579203a3cf9e",
+      "est_cost_usd": 0.111557,
+      "est_bytes": 1711192,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTJ6"
+      ],
+      "start": "2026-03-24",
+      "end": "2026-04-26",
+      "root": "MBT",
+      "raw_symbol": "MBTJ6",
+      "job": "bars_micro",
+      "key": "0c9b9427ab3924759113",
+      "est_cost_usd": 0.106862,
+      "est_bytes": 1639176,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTK6"
+      ],
+      "start": "2026-04-21",
+      "end": "2026-05-30",
+      "root": "MBT",
+      "raw_symbol": "MBTK6",
+      "job": "bars_micro",
+      "key": "0a8fc580e3758eb8232e",
+      "est_cost_usd": 0.13164,
+      "est_bytes": 2019248,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTM6"
+      ],
+      "start": "2026-05-25",
+      "end": "2026-06-27",
+      "root": "MBT",
+      "raw_symbol": "MBTM6",
+      "job": "bars_micro",
+      "key": "fd5c728d698730f2c32e",
+      "est_cost_usd": 0.122447,
+      "est_bytes": 1878240,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTN6"
+      ],
+      "start": "2026-06-22",
+      "end": "2026-08-01",
+      "root": "MBT",
+      "raw_symbol": "MBTN6",
+      "job": "bars_micro",
+      "key": "f55967953f9f3eb316b1",
+      "est_cost_usd": 0.144925,
+      "est_bytes": 2223032,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTQ6"
+      ],
+      "start": "2026-07-27",
+      "end": "2026-08-29",
+      "root": "MBT",
+      "raw_symbol": "MBTQ6",
+      "job": "bars_micro",
+      "key": "5396c1897aafa515471c",
+      "est_cost_usd": 0.115781,
+      "est_bytes": 1775984,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTU6"
+      ],
+      "start": "2026-08-24",
+      "end": "2026-09-26",
+      "root": "MBT",
+      "raw_symbol": "MBTU6",
+      "job": "bars_micro",
+      "key": "1984699ebdf145b7bf86",
+      "est_cost_usd": 0.123407,
+      "est_bytes": 1892968,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTV6"
+      ],
+      "start": "2026-09-21",
+      "end": "2026-10-31",
+      "root": "MBT",
+      "raw_symbol": "MBTV6",
+      "job": "bars_micro",
+      "key": "addb6c6fe1597175c05d",
+      "est_cost_usd": 0.143319,
+      "est_bytes": 2198392,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTX6"
+      ],
+      "start": "2026-10-26",
+      "end": "2026-11-28",
+      "root": "MBT",
+      "raw_symbol": "MBTX6",
+      "job": "bars_micro",
+      "key": "75f8013da88e34403620",
+      "est_cost_usd": 0.121991,
+      "est_bytes": 1871240,
+      "status": "to_buy"
+    },
+    {
+      "dataset": "GLBX.MDP3",
+      "schema": "ohlcv-1m",
+      "stype_in": "raw_symbol",
+      "symbols": [
+        "MBTZ6"
+      ],
+      "start": "2026-11-23",
+      "end": "2026-12-01",
+      "root": "MBT",
+      "raw_symbol": "MBTZ6",
+      "job": "bars_micro",
+      "key": "a740fe94f8e38ebf03c6",
+      "est_cost_usd": 0.028502,
+      "est_bytes": 437192,
+      "status": "to_buy"
+    }
+  ]
+}
